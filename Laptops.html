@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptops</title>
+    <link rel="stylesheet" href="Laptops.css">
+    <link rel="stylesheet" href="carrito.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header con ícono del carrito -->
+    <header class="header-top">
+        <span>Laptops</span>
+        <div id="carrito-icono" onclick="toggleCarrito()">
+            🛒 <span id="carrito-contador">0</span>
+        </div>
+    </header>
+
+    <!-- Panel lateral del carrito -->
+    <div id="panel-carrito">
+        <h3>🛒 Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <div class="carrito-footer">
+            <p>Total de productos: <strong id="carrito-total">0</strong></p>
+            <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+        </div>
+    </div>
+
+    <!-- Notificación -->
+    <div id="carrito-notif"></div>
+
+    <main>
+
+        <!-- Sección Asus -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Asus</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus.png" alt="Laptop Asus"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus', 'imagenes/Laptops/Laptop Asus.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus1.png" alt="Laptop Asus 1"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 1', 'imagenes/Laptops/Laptop Asus1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus2.png" alt="Laptop Asus 2"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 2', 'imagenes/Laptops/Laptop Asus2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus3.png" alt="Laptop Asus 3"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 3', 'imagenes/Laptops/Laptop Asus3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus4.png" alt="Laptop Asus 4"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 4', 'imagenes/Laptops/Laptop Asus4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus5.png" alt="Laptop Asus 5"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 5', 'imagenes/Laptops/Laptop Asus5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus6.png" alt="Laptop Asus 6"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 6', 'imagenes/Laptops/Laptop Asus6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus7.png" alt="Laptop Asus 7"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 7', 'imagenes/Laptops/Laptop Asus7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus8.png" alt="Laptop Asus 8"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 8', 'imagenes/Laptops/Laptop Asus8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Asus9.png" alt="Laptop Asus 9"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Asus 9', 'imagenes/Laptops/Laptop Asus9.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Dell -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Dell</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell.png" alt="Laptop Dell"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell', 'imagenes/Laptops/Laptop Dell.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell1.png" alt="Laptop Dell 1"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 1', 'imagenes/Laptops/Laptop Dell1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell2.png" alt="Laptop Dell 2"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 2', 'imagenes/Laptops/Laptop Dell2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell3.png" alt="Laptop Dell 3"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 3', 'imagenes/Laptops/Laptop Dell3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell4.png" alt="Laptop Dell 4"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 4', 'imagenes/Laptops/Laptop Dell4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell5.png" alt="Laptop Dell 5"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 5', 'imagenes/Laptops/Laptop Dell5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell6.png" alt="Laptop Dell 6"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 6', 'imagenes/Laptops/Laptop Dell6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell7.png" alt="Laptop Dell 7"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 7', 'imagenes/Laptops/Laptop Dell7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell8.png" alt="Laptop Dell 8"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 8', 'imagenes/Laptops/Laptop Dell8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Dell9.png" alt="Laptop Dell 9"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Dell 9', 'imagenes/Laptops/Laptop Dell9.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección HP -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">HP</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP.png" alt="Laptop HP"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP', 'imagenes/Laptops/Laptop HP.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP1.png" alt="Laptop HP 1"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 1', 'imagenes/Laptops/Laptop HP1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP2.png" alt="Laptop HP 2"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 2', 'imagenes/Laptops/Laptop HP2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP3.png" alt="Laptop HP 3"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 3', 'imagenes/Laptops/Laptop HP3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP4.png" alt="Laptop HP 4"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 4', 'imagenes/Laptops/Laptop HP4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP5.png" alt="Laptop HP 5"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 5', 'imagenes/Laptops/Laptop HP5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP6.png" alt="Laptop HP 6"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 6', 'imagenes/Laptops/Laptop HP6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP7.png" alt="Laptop HP 7"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 7', 'imagenes/Laptops/Laptop HP7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP8.png" alt="Laptop HP 8"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 8', 'imagenes/Laptops/Laptop HP8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop HP9.png" alt="Laptop HP 9"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop HP 9', 'imagenes/Laptops/Laptop HP9.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Lenovo -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Lenovo</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo.png" alt="Laptop Lenovo"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo', 'imagenes/Laptops/Laptop Lenovo.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo1.png" alt="Laptop Lenovo 1"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 1', 'imagenes/Laptops/Laptop Lenovo1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo2.png" alt="Laptop Lenovo 2"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 2', 'imagenes/Laptops/Laptop Lenovo2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo3.png" alt="Laptop Lenovo 3"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 3', 'imagenes/Laptops/Laptop Lenovo3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo4.png" alt="Laptop Lenovo 4"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 4', 'imagenes/Laptops/Laptop Lenovo4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo5.png" alt="Laptop Lenovo 5"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 5', 'imagenes/Laptops/Laptop Lenovo5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo6.png" alt="Laptop Lenovo 6"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 6', 'imagenes/Laptops/Laptop Lenovo6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo7.png" alt="Laptop Lenovo 7"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 7', 'imagenes/Laptops/Laptop Lenovo7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo8.png" alt="Laptop Lenovo 8"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 8', 'imagenes/Laptops/Laptop Lenovo8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="imagenes/Laptops/Laptop Lenovo9.png" alt="Laptop Lenovo 9"><button class="btn-agregar" onclick="agregarAlCarrito('Laptop Lenovo 9', 'imagenes/Laptops/Laptop Lenovo9.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="carrito.js"></script>
+    <script>
+        // Arrastre con mouse en galerías horizontales
+        const galerias = document.querySelectorAll('.galeria.horizontal');
+        galerias.forEach(galeria => {
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+            galeria.addEventListener('mousedown', (e) => {
+                if (e.target.classList.contains('btn-agregar')) return;
+                isDown = true;
+                galeria.classList.add('dragging');
+                startX = e.pageX - galeria.offsetLeft;
+                scrollLeft = galeria.scrollLeft;
+            });
+            galeria.addEventListener('mouseleave', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mouseup', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - galeria.offsetLeft;
+                galeria.scrollLeft = scrollLeft - (x - startX) * 2;
+            });
+        });
+    </script>
+
+</body>
+</html>

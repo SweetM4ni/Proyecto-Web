@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escritorio</title>
+    <link rel="stylesheet" href="Escritorio.css">
+    <link rel="stylesheet" href="../carrito.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header con ícono del carrito -->
+    <header class="header-top">
+        <span>Escritorio</span>
+        <div id="carrito-icono" onclick="toggleCarrito()">
+            🛒 <span id="carrito-contador">0</span>
+        </div>
+    </header>
+
+    <!-- Panel lateral del carrito -->
+    <div id="panel-carrito">
+        <h3>🛒 Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <div class="carrito-footer">
+            <p>Total de productos: <strong id="carrito-total">0</strong></p>
+            <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+        </div>
+    </div>
+
+    <!-- Notificación -->
+    <div id="carrito-notif"></div>
+
+    <main>
+
+        <!-- Sección AMD -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">AMD</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc1.png" alt="PC AMD 1"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 1', '../imagenes/Escritorio/AMDpc1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc2.png" alt="PC AMD 2"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 2', '../imagenes/Escritorio/AMDpc2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc3.png" alt="PC AMD 3"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 3', '../imagenes/Escritorio/AMDpc3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc4.png" alt="PC AMD 4"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 4', '../imagenes/Escritorio/AMDpc4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc5.png" alt="PC AMD 5"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 5', '../imagenes/Escritorio/AMDpc5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/AMDpc6.png" alt="PC AMD 6"><button class="btn-agregar" onclick="agregarAlCarrito('PC AMD 6', '../imagenes/Escritorio/AMDpc6.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Intel -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Intel</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc1.png" alt="PC Intel 1"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 1', '../imagenes/Escritorio/INTELpc1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc2.png" alt="PC Intel 2"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 2', '../imagenes/Escritorio/INTELpc2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc3.png" alt="PC Intel 3"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 3', '../imagenes/Escritorio/INTELpc3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc4.png" alt="PC Intel 4"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 4', '../imagenes/Escritorio/INTELpc4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc5.png" alt="PC Intel 5"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 5', '../imagenes/Escritorio/INTELpc5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/INTELpc6.png" alt="PC Intel 6"><button class="btn-agregar" onclick="agregarAlCarrito('PC Intel 6', '../imagenes/Escritorio/INTELpc6.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Económica -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Económica</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/Economica.png" alt="PC Económica 1"><button class="btn-agregar" onclick="agregarAlCarrito('PC Económica 1', '../imagenes/Escritorio/Economica.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Economica2.png" alt="PC Económica 2"><button class="btn-agregar" onclick="agregarAlCarrito('PC Económica 2', '../imagenes/Escritorio/Economica2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Economica3.png" alt="PC Económica 3"><button class="btn-agregar" onclick="agregarAlCarrito('PC Económica 3', '../imagenes/Escritorio/Economica3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Economica4.png" alt="PC Económica 4"><button class="btn-agregar" onclick="agregarAlCarrito('PC Económica 4', '../imagenes/Escritorio/Economica4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Economica5.png" alt="PC Económica 5"><button class="btn-agregar" onclick="agregarAlCarrito('PC Económica 5', '../imagenes/Escritorio/Economica5.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Mini PC -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Mini PC</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini1.png" alt="Mini PC 1"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 1', '../imagenes/Escritorio/mini1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini2.png" alt="Mini PC 2"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 2', '../imagenes/Escritorio/mini2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini3.png" alt="Mini PC 3"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 3', '../imagenes/Escritorio/mini3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini4.png" alt="Mini PC 4"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 4', '../imagenes/Escritorio/mini4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini5.png" alt="Mini PC 5"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 5', '../imagenes/Escritorio/mini5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/mini6.png" alt="Mini PC 6"><button class="btn-agregar" onclick="agregarAlCarrito('Mini PC 6', '../imagenes/Escritorio/mini6.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Oficina -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Oficina</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina1.png" alt="PC Oficina 1"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 1', '../imagenes/Escritorio/Oficina1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina2.png" alt="PC Oficina 2"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 2', '../imagenes/Escritorio/Oficina2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina3.png" alt="PC Oficina 3"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 3', '../imagenes/Escritorio/Oficina3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina4.png" alt="PC Oficina 4"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 4', '../imagenes/Escritorio/Oficina4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina5.png" alt="PC Oficina 5"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 5', '../imagenes/Escritorio/Oficina5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina6.png" alt="PC Oficina 6"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 6', '../imagenes/Escritorio/Oficina6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Oficina7.png" alt="PC Oficina 7"><button class="btn-agregar" onclick="agregarAlCarrito('PC Oficina 7', '../imagenes/Escritorio/Oficina7.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Servidor -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Servidor</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor1.png" alt="Servidor 1"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 1', '../imagenes/Escritorio/Servidor1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor2.png" alt="Servidor 2"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 2', '../imagenes/Escritorio/Servidor2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor3.png" alt="Servidor 3"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 3', '../imagenes/Escritorio/Servidor3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor4.png" alt="Servidor 4"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 4', '../imagenes/Escritorio/Servidor4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor5.png" alt="Servidor 5"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 5', '../imagenes/Escritorio/Servidor5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/Servidor6.png" alt="Servidor 6"><button class="btn-agregar" onclick="agregarAlCarrito('Servidor 6', '../imagenes/Escritorio/Servidor6.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Workstation -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Workstation</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Escritorio/work1.png" alt="Workstation 1"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 1', '../imagenes/Escritorio/work1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work2.png" alt="Workstation 2"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 2', '../imagenes/Escritorio/work2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work3.png" alt="Workstation 3"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 3', '../imagenes/Escritorio/work3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work4.png" alt="Workstation 4"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 4', '../imagenes/Escritorio/work4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work5.png" alt="Workstation 5"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 5', '../imagenes/Escritorio/work5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work6.png" alt="Workstation 6"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 6', '../imagenes/Escritorio/work6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Escritorio/work7.png" alt="Workstation 7"><button class="btn-agregar" onclick="agregarAlCarrito('Workstation 7', '../imagenes/Escritorio/work7.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../carrito.js"></script>
+    <script>
+        const galerias = document.querySelectorAll('.galeria.horizontal');
+        galerias.forEach(galeria => {
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+            galeria.addEventListener('mousedown', (e) => {
+                if (e.target.classList.contains('btn-agregar')) return;
+                isDown = true;
+                galeria.classList.add('dragging');
+                startX = e.pageX - galeria.offsetLeft;
+                scrollLeft = galeria.scrollLeft;
+            });
+            galeria.addEventListener('mouseleave', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mouseup', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - galeria.offsetLeft;
+                galeria.scrollLeft = scrollLeft - (x - startX) * 2;
+            });
+        });
+    </script>
+
+</body>
+</html>

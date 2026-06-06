@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impresión</title>
+    <link rel="stylesheet" href="Impresion.css">
+    <link rel="stylesheet" href="../carrito.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header con ícono del carrito -->
+    <header class="header-top">
+        <span>Impresión</span>
+        <div id="carrito-icono" onclick="toggleCarrito()">
+            🛒 <span id="carrito-contador">0</span>
+        </div>
+    </header>
+
+    <!-- Panel lateral del carrito -->
+    <div id="panel-carrito">
+        <h3>🛒 Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <div class="carrito-footer">
+            <p>Total de productos: <strong id="carrito-total">0</strong></p>
+            <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+        </div>
+    </div>
+
+    <!-- Notificación -->
+    <div id="carrito-notif"></div>
+
+    <main>
+
+        <!-- Sección Impresoras -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Impresoras</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora1.png" alt="Impresora 1"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 1', '../imagenes/Impresion/Impresora1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora2.png" alt="Impresora 2"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 2', '../imagenes/Impresion/Impresora2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora3.png" alt="Impresora 3"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 3', '../imagenes/Impresion/Impresora3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora4.png" alt="Impresora 4"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 4', '../imagenes/Impresion/Impresora4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora5.png" alt="Impresora 5"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 5', '../imagenes/Impresion/Impresora5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora6.png" alt="Impresora 6"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 6', '../imagenes/Impresion/Impresora6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora7.png" alt="Impresora 7"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 7', '../imagenes/Impresion/Impresora7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/Impresora8.png" alt="Impresora 8"><button class="btn-agregar" onclick="agregarAlCarrito('Impresora 8', '../imagenes/Impresion/Impresora8.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Papel -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Papel</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Impresion/papel1.png" alt="Papel 1"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 1', '../imagenes/Impresion/papel1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel2.png" alt="Papel 2"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 2', '../imagenes/Impresion/papel2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel3.png" alt="Papel 3"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 3', '../imagenes/Impresion/papel3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel4.png" alt="Papel 4"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 4', '../imagenes/Impresion/papel4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel5.png" alt="Papel 5"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 5', '../imagenes/Impresion/papel5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel6.png" alt="Papel 6"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 6', '../imagenes/Impresion/papel6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel7.png" alt="Papel 7"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 7', '../imagenes/Impresion/papel7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel8.png" alt="Papel 8"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 8', '../imagenes/Impresion/papel8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel9.png" alt="Papel 9"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 9', '../imagenes/Impresion/papel9.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/papel10.png" alt="Papel 10"><button class="btn-agregar" onclick="agregarAlCarrito('Papel 10', '../imagenes/Impresion/papel10.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+        <!-- Sección Tinta -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Tinta</h2>
+            <div class="galeria horizontal">
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta1.png" alt="Tinta 1"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 1', '../imagenes/Impresion/tinta1.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta2.png" alt="Tinta 2"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 2', '../imagenes/Impresion/tinta2.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta3.png" alt="Tinta 3"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 3', '../imagenes/Impresion/tinta3.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta4.png" alt="Tinta 4"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 4', '../imagenes/Impresion/tinta4.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta5.png" alt="Tinta 5"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 5', '../imagenes/Impresion/tinta5.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta6.png" alt="Tinta 6"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 6', '../imagenes/Impresion/tinta6.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta7.png" alt="Tinta 7"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 7', '../imagenes/Impresion/tinta7.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta8.png" alt="Tinta 8"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 8', '../imagenes/Impresion/tinta8.png')">+ Agregar</button></div>
+                <div class="FOTO"><img src="../imagenes/Impresion/tinta9.png" alt="Tinta 9"><button class="btn-agregar" onclick="agregarAlCarrito('Tinta 9', '../imagenes/Impresion/tinta9.png')">+ Agregar</button></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../carrito.js"></script>
+    <script>
+        const galerias = document.querySelectorAll('.galeria.horizontal');
+        galerias.forEach(galeria => {
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+            galeria.addEventListener('mousedown', (e) => {
+                if (e.target.classList.contains('btn-agregar')) return;
+                isDown = true;
+                galeria.classList.add('dragging');
+                startX = e.pageX - galeria.offsetLeft;
+                scrollLeft = galeria.scrollLeft;
+            });
+            galeria.addEventListener('mouseleave', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mouseup', () => { isDown = false; galeria.classList.remove('dragging'); });
+            galeria.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - galeria.offsetLeft;
+                galeria.scrollLeft = scrollLeft - (x - startX) * 2;
+            });
+        });
+    </script>
+
+</body>
+</html>

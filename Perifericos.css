@@ -1,0 +1,79 @@
+/* Estilos exclusivos para Perifericos.html */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0b0d;
+    color: white;
+}
+
+.titulo-seccion {
+    text-align: center;
+    padding: 15px;
+    font-size: 32px;
+    color: blueviolet;
+    font-family: "Lato", sans-serif;
+}
+
+.seccion {
+    border-bottom: 2px solid #520d54;
+    padding: 20px;
+}
+
+.galeria {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* Horizontal: las fotos van en fila deslizable */
+.galeria.horizontal {
+    flex-direction: row;
+    flex-wrap: nowrap;        /* que no bajen a la siguiente línea */
+    overflow-x: auto;         /* scroll horizontal */
+    cursor: grab;             /* cursor de arrastre */
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+}
+
+/* Ocultar la barra de scroll pero mantener funcionalidad */
+.galeria.horizontal::-webkit-scrollbar {
+    height: 6px;
+}
+
+.galeria.horizontal::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+.galeria.horizontal::-webkit-scrollbar-thumb {
+    background: #520d54;
+    border-radius: 10px;
+}
+
+.galeria.horizontal.dragging {
+    cursor: grabbing;
+}
+
+.FOTO {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #520d54;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.FOTO img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}

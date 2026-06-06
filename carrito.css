@@ -1,0 +1,210 @@
+/* =============================================
+   carrito.css - Estilos compartidos del carrito
+   ============================================= */
+
+/* Header con carrito */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+/* Ícono del carrito */
+#carrito-icono {
+    position: relative;
+    cursor: pointer;
+    font-size: 28px;
+    color: white;
+    user-select: none;
+}
+
+#carrito-contador {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Panel lateral del carrito */
+#panel-carrito {
+    position: fixed;
+    top: 0;
+    right: -380px;
+    width: 360px;
+    height: 100vh;
+    background-color: #1a1a1a;
+    border-left: 2px solid #520d54;
+    z-index: 1000;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+#panel-carrito.abierto {
+    right: 0;
+}
+
+#panel-carrito h3 {
+    color: blueviolet;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: "Lato", sans-serif;
+    border-bottom: 1px solid #520d54;
+    padding-bottom: 10px;
+}
+
+/* Lista de items */
+#lista-carrito {
+    list-style: none;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.carrito-vacio {
+    color: #888;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.carrito-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.carrito-item img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    background-color: #111;
+    border-radius: 6px;
+    border: 1px solid #520d54;
+}
+
+.carrito-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.carrito-item-nombre {
+    color: white;
+    font-size: 13px;
+}
+
+.carrito-item-cantidad {
+    color: #888;
+    font-size: 12px;
+}
+
+.btn-eliminar {
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: color 0.2s, background 0.2s;
+}
+
+.btn-eliminar:hover {
+    color: white;
+    background-color: #520d54;
+}
+
+/* Footer del panel */
+.carrito-footer {
+    margin-top: 15px;
+    border-top: 1px solid #520d54;
+    padding-top: 15px;
+}
+
+.carrito-footer p {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.btn-vaciar {
+    width: 100%;
+    padding: 10px;
+    background-color: #520d54;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.btn-vaciar:hover {
+    background-color: blueviolet;
+}
+
+/* Botón agregar en cada FOTO */
+.FOTO {
+    position: relative;
+}
+
+.btn-agregar {
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #520d54;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 11px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s, background 0.2s;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.FOTO:hover .btn-agregar {
+    opacity: 1;
+}
+
+.btn-agregar:hover {
+    background-color: blueviolet;
+}
+
+/* Notificación */
+#carrito-notif {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #520d54;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    z-index: 2000;
+}
+
+#carrito-notif.visible {
+    opacity: 1;
+}
